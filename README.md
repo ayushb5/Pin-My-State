@@ -8,7 +8,7 @@ If the pin is placed correctly, the state gets colored and marked as completed.
 This project demonstrates the practical use of:
 
 - DOM Manipulation
-- Drag and Drop API
+- Drag and Drop
 - Fetch API (loading JSON data)
 - Event Handling
 - Dynamic UI updates
